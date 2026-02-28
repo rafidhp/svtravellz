@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="../asset/favicon.ico" type="image/x-icon">
+    <link href="../css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="login.css" />
+    <title>Login | SVTravellz</title>
+  </head>
+
+  <body style="background-color: #fff8ef">
+    <!-- Navbar Start -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light"
+      style="background-color: #fff8ef"
+    >
+      <div class="container">
+        <img
+          src="../asset/seventeen-kpop-logo-removebg-preview 1.png"
+          alt="..."
+          class="navbar-brand"
+        />
+        <img src="../asset/SVTravellz.png" alt="..." class="navbar-brand" />
+        <button
+          class="navbar-toggler d-lg-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapsibleNavId"
+          aria-controls="collapsibleNavId"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="collapsibleNavId">
+          <ul class="navbar-nav me-auto mt-2 mt-lg-0"></ul>
+          <ul class="navbar-nav mt-2 mt-lg-0 me-5">
+            <li class="nav-item mx-3">
+              <a class="nav-link" href="../index.html" aria-current="page"
+                >Home <span class="visually-hidden">(current)</span></a
+              >
+            </li>
+            <li class="nav-item mx-3">
+              <a
+                class="nav-link"
+                href="#"
+                data-bs-toggle="modal"
+                data-bs-target="#exampleModal"
+                >My Booking</a
+              >
+
+              <!-- Modal -->
+              <div
+                class="modal fade"
+                id="exampleModal"
+                tabindex="-1"
+                aria-labelledby="exampleModalLabel"
+                aria-hidden="true"
+              >
+                <div class="modal-dialog modal-dialog-centered">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h1 class="modal-title fs-5" id="exampleModalLabel">
+                        SVTravellz
+                      </h1>
+                      <button
+                        type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close"
+                      ></button>
+                    </div>
+                    <div class="modal-body">Please Login First</div>
+                    <div class="modal-footer">
+                      <button
+                        type="button"
+                        class="btn btn-primary"
+                        data-bs-dismiss="modal"
+                      >
+                        OK
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+          <form class="d-flex my-2 my-lg-0">
+            <button
+              class="btn my-2 my-sm-0 px-4 fw-semibold"
+              style="background-color: #d9d9d9; color: #673f68"
+              type="submit"
+            >
+              Login
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <div class="container my-5">
+      <div class="row">
+        <div
+          class="col-12 col-md-6 d-flex justify-content-center align-items-center mb-5 mt-4 left-animation"
+        >
+          <img
+            src="../asset/photo_6178970841333741443_x-removebg-preview 1.png"
+            alt="..."
+            width="450px"
+            class="img-fluid"
+          />
+        </div>
+        <div class="col-12 col-md-6 justify-content-center right-animation">
+          <div
+            class="card container"
+            style="
+              background-color: #d9d9d9;
+              width: 430px;
+              box-shadow: -5px 9px 13px 0px rgba(0, 0, 0, 0.76);
+            "
+          >
+            <form
+              class="card-body py-4 needs-validate"
+              id="form-login"
+              novalidate
+            >
+              <h3 class="card-title fw-bold">Login</h3>
+              <div class="row mt-4">
+                <div class="col mb-3 has-validation">
+                  <label for="username" class="form-label fw-semibold"
+                    >Username</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="username"
+                    placeholder="Enter Username"
+                    required
+                  />
+                  <div class="invalid-feedback">Please fill out this field</div>
+                </div>
+              </div>
+              <div class="row">
+                <div class="col mb-3">
+                  <label for="password" class="form-label fw-semibold"
+                    >Password
+                  </label>
+                  <input
+                    type="password"
+                    class="form-control"
+                    id="password"
+                    placeholder="Enter password"
+                    required
+                  />
+                  <div class="invalid-feedback">Please fill out this field</div>
+                </div>
+              </div>
+              <div class="row my-4">
+                <div
+                  class="col d-flex justify-content-center align-items-center"
+                >
+                  <button
+                    class="btn fw-semibold"
+                    onclick="login()"
+                    style="background-color: #673f68; color: white; width: 100%"
+                    data-bs-toggle="modal"
+                    data-bs-target="#invalidAccount"
+                  >
+                    Login
+                  </button>
+                  <!-- Modal -->
+                  <div
+                    class="modal fade"
+                    id="invalidAccount"
+                    tabindex="-1"
+                    aria-labelledby="exampleModalLabel"
+                    aria-hidden="true"
+                  >
+                    <div class="modal-dialog modal-dialog-centered">
+                      <div class="modal-content">
+                        <div class="modal-header">
+                          <h1 class="modal-title fs-5" id="exampleModalLabel">
+                            SVTravellz
+                          </h1>
+                          <button
+                            type="button"
+                            class="btn-close"
+                            data-bs-dismiss="modal"
+                            aria-label="Close"
+                          ></button>
+                        </div>
+                        <div class="modal-body">Sorry, your account has not been registered</div>
+                        <div class="modal-footer">
+                          <button
+                            type="button"
+                            class="btn btn-primary"
+                            data-bs-dismiss="modal"
+                          >
+                            OK
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/bootstrap.bundle.js"></script>
+    <script src="login.js"></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+#customer-detail {
+    position: relative;
+    animation-name: detail;
+    animation-duration: 1s;
+    animation-timing-function: ease-out;
+}
+
+@keyframes detail {
+    0%   {left:0px; top:-100px;}
+    100% {left:0px; top:0px;}
+}
+
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    margin: 0; 
+}

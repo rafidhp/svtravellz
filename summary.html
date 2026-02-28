@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="asset/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <title>Summary | SVTravellz</title>
+</head>
+<body style="background-color: #fff8ef;">
+
+    <div class="container p-5">
+        <div class="card container" style="background-color: #d9d9d9;">
+            <div class="card-header text-center" style="background-color: #d9d9d9;">
+                <h4>Booking Successful</h4>
+            </div>
+            <div class="card-body">
+                <h5 class="card-title text-center">Order Details</h5>
+                <div class="row">
+                    <div class="col text-center">Name</div>
+                    <div class="col text-center" id="name"></div>
+                </div>
+                <div class="row">
+                    <div class="col text-center">Account Name</div>
+                    <div class="col text-center" id="accountName"></div>
+                </div>
+                <div class="row">
+                    <div class="col text-center">Phone Number</div>
+                    <div class="col text-center" id="phoneNumber"></div>
+                </div>
+                <div class="row">
+                    <div class="col text-center">Email</div>
+                    <div class="col text-center" id="email"></div>
+                </div>
+                <div class="row">
+                    <div class="col text-center">From City</div>
+                    <div class="col text-center" id="fromCity"></div>
+                </div>
+                <div class="row">
+                    <div class="col text-center">To City</div>
+                    <div class="col text-center" id="toCity"></div>
+                </div>
+                <div class="row">
+                    <div class="col text-center">Seat</div>
+                    <div class="col text-center" id="seat"></div>
+                </div>
+                <div class="row">
+                    <div class="col text-center">Date</div>
+                    <div class="col text-center" id="date"></div>
+                </div>
+
+                <br>
+                <hr>
+                <br>
+
+                <div class="row">
+                    <div class="col text-center">Payment Method</div>
+                    <div class="col text-center" id="paymentMethod"></div>
+                </div>
+                <div class="row">
+                    <div class="col text-center">Card Username</div>
+                    <div class="col text-center" id="cardUsername"></div>
+                </div>
+                <div class="row">
+                    <div class="col text-center">Card Number</div>
+                    <div class="col text-center" id="cardNumber"></div>
+                </div>
+                
+                <br>
+                
+                <div class="row">
+                    <div class="col text-center fw-semibold">Total</div>
+                    <div class="col text-center fw-semibold" id="totalPrice">Rp. </div>
+                </div>
+
+                <br>
+                <div class="row">
+                    <div class="col fw-semibold">
+                        <p>Thank you for entrusting your trip to SVTravellz! Please check <br> your email for e-ticket!</p>
+                    </div>
+                </div>
+                <div class="row text-end">
+                    <div class="col">
+                        <button class="btn btn-secondary" onclick="okButton()">OK</button>
+                        <button class="btn btn-primary" onclick="orderAgain()">Order Again</button>
+                    </div>
+                </div>
+            </div>
+            <div id="cardFooter" class="card-footer text-muted text-center" style="background-color: #d9d9d9;">
+                
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/bootstrap.bundle.js"></script>
+    <script src="summary.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="asset/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <title>Account List | SVTravellz</title>
+  </head>
+  <body style="background-color: #fff8ef;">
+    <div id="valid">
+      <!-- Navbar Start -->
+      <nav
+        class="navbar navbar-expand-lg navbar-light"
+        style="background-color: #fff8ef"
+      >
+        <div class="container">
+          <img
+            src="asset/seventeen-kpop-logo-removebg-preview 1.png"
+            alt="..."
+            class="navbar-brand"
+          />
+          <img src="asset/SVTravellz.png" alt="..." class="navbar-brand" />
+          <button
+            class="navbar-toggler d-lg-none"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#collapsibleNavId"
+            aria-controls="collapsibleNavId"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="collapsibleNavId">
+            <ul class="navbar-nav me-auto mt-2 mt-lg-0"></ul>
+            <ul class="navbar-nav mt-2 mt-lg-0 me-5">
+              <li class="nav-item mx-3">
+                <a class="nav-link" href="#" aria-current="page"
+                  data-bs-toggle="modal"
+                  data-bs-target="#staticBackdrop"
+                  >Home <span class="visually-hidden">(current)</span></a
+                >
+              </li>
+              <li class="nav-item mx-3">
+                <a
+                  class="nav-link"
+                  href="#"
+                  data-bs-toggle="modal"
+                  data-bs-target="#staticBackdrop"
+                  >My Booking</a
+                >
+      
+                <!-- Modal -->
+                <div
+                  class="modal fade"
+                  id="staticBackdrop"
+                  data-bs-backdrop="static"
+                  data-bs-keyboard="false"
+                  tabindex="-1"
+                  aria-labelledby="staticBackdropLabel"
+                  aria-hidden="true"
+                >
+                  <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="staticBackdropLabel">
+                          SVTravellz
+                        </h1>
+                        <button
+                          type="button"
+                          class="btn-close"
+                          data-bs-dismiss="modal"
+                          aria-label="Close"
+                        ></button>
+                      </div>
+                      <div class="modal-body">You must login using an user account</div>
+                      <div class="modal-footer">
+                        <button
+                          type="button"
+                          class="btn btn-secondary"
+                          data-bs-dismiss="modal"
+                        >
+                          Close
+                        </button>
+                        <button type="button" onclick="logout()" class="btn btn-primary">
+                          Login
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="nav-item mx-3">
+                <a class="nav-link active fw-semibold" href="account_list.html">Account List</a>
+              </li>
+            </ul>
+            <form class="d-flex my-2 my-lg-0">
+              <div class="dropdown">
+                <button id="user" class="btn dropdown-toggle my-2 my-sm-0 px-4 fw-semibold" style="background-color: #d9d9d9; color: #673f68" type="button" data-bs-toggle="dropdown">
+                  
+                </button>
+                <ul class="dropdown-menu">
+                  <li><button type="button" class="dropdown-item" onclick="logout()">Logout</button></li>
+                </ul>
+              </div>
+            </form>
+          </div>
+        </div>
+      </nav>
+      <!-- Navbar End -->
+      
+      <div class="container">
+        <div class="card" style="background-color: #d9d9d9;">
+          <div class="card-body">
+            <h4 class="card-title text-center">Registered Account</h4>
+            <hr>
+            <div class="row">
+              <div class="col text-center">
+                <p id="demo"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- jika belum login start -->
+  <div id="invalid" class="container justify-content-center mt-5">
+    <div class="alert alert-warning" role="alert">
+      You have logged out please <a href="auth/login.html" class="alert-link">login again</a>
+    </div>
+  </div>
+  <!-- jika belum login End -->
+
+    <script src="js/bootstrap.bundle.js"></script>
+    <script src="account_list.js"></script>
+  </body>
+</html>

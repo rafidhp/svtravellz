@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="./asset/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="./css/bootstrap.min.css" />
+  <link rel="stylesheet" href="./style.css" />
+  <title>Home | SVTravellz</title>
+</head>
+
+<body style="background-color: #fff8ef">
+  <!-- Navbar Start -->
+  <nav class="navbar navbar-expand-lg navbar-light " style="background-color: #fff8ef">
+    <div class="container">
+      <img src="asset/seventeen-kpop-logo-removebg-preview 1.png" alt="..." class="navbar-brand" />
+      <img src="asset/SVTravellz.png" alt="..." class="navbar-brand" />
+      <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse"
+        data-bs-target="#collapsibleNavId" aria-controls="collapsibleNavId" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="collapsibleNavId">
+        <ul class="navbar-nav me-auto mt-2 mt-lg-0"></ul>
+        <ul class="navbar-nav mt-2 mt-lg-0 me-5">
+          <li class="nav-item mx-3">
+            <a class="nav-link active fw-semibold" href="index.html" aria-current="page">Home <span
+                class="visually-hidden">(current)</span></a>
+          </li>
+          <li class="nav-item mx-3">
+            <a class="nav-link" href="#price-check" aria-current="page">Price Check </a>
+          </li>
+          <li class="nav-item mx-3">
+            <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#staticBackdrop">My Booking</a>
+
+            <!-- Modal -->
+            <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+              <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                  <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="staticBackdropLabel">SVTravellz</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  </div>
+                  <div class="modal-body">
+                    Please Login First
+                  </div>
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <a href="auth/login.html" class="text-decoration-none">
+                      <button type="button" class="btn btn-primary">Login</button>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+        <form class="d-flex my-2 my-lg-0">
+          <a href="auth/login.html" class="text-decoration-none">
+            <button class="btn my-2 my-sm-0 px-4 fw-semibold" style="background-color: #d9d9d9; color: #673f68" type="button">
+              Login
+            </button>
+          </a>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- Navbar End -->
+
+  <!-- Content Start -->
+  <div class="container my-5">
+
+    <!-- Judul Home Start -->
+    <div class="row animation-1">
+      <div class="col-md-6">
+        <h5 style="color: #673f68">
+          BEST DESTINATIONS AROUND THE JAVA ISLAND
+        </h5>
+        <h1 class="judul-home">
+          Travel to the any corner
+          <div class="sub-judul">of the Java Island</div>
+        </h1>
+      </div>
+      <div class="col-md-6 d-flex align-items-center justify-content-center">
+        <img src="asset/photo_6178970841333741443_x-removebg-preview 1.png" alt="..." class="img-fluid" width="450px" />
+      </div>
+    </div>
+    <!-- Judul Home End -->
+
+    <!-- Price Check Start -->
+    <div id="price-check">
+      <div class="row animation-1">
+        <div class="col mt-4" style="color: #673f68">
+          <h5>
+            We can build the holidays of your dreams and make them
+            <br />unforgettable
+          </h5>
+        </div>
+      </div>
+      <div class="row my-2 animation-1">
+        <div class="card" style="background-color: #d9d9d9">
+          <div class="card-body">
+            <h4 class="card-title">Bus & Travel Ticket</h4>
+            <div class="form-group row align-items-center fw-semibold">
+              <div class="col-6">From</div>
+              <div class="col-6">To</div>
+            </div>
+            <div class="form-group row align-items-center fw-semibold mb-3">
+              <div class="col-6">
+                <div class="input-group">
+                  <span class="input-group-text" style="background-color: #c6c6c6;"><img src="asset/from_to.png" alt="..."></span>
+                  <select class="form-select " aria-label="Default select example" style="background-color: #c6c6c6;">
+                    <option disabled selected>Open this select menu</option>
+                    <option value="Bandung">Bandung</option>
+                    <option value="Bekasi">Bekasi</option>
+                    <option value="Bogor">Bogor</option>
+                    <option value="Cirebon">Cirebon</option>
+                    <option value="Jakarta">Jakarta</option>
+                    <option value="Karawang">Karawang</option>
+                    <option value="Malang">Malang</option>
+                    <option value="Semarang">Semarang</option>
+                    <option value="Surabaya">Surabaya</option>
+                    <option value="Yogyakarta">Yogyakarta</option>
+                  </select>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="input-group">
+                  <span class="input-group-text" style="background-color: #c6c6c6;"><img src="asset/from_to.png" alt="..."></span>
+                  <select class="form-select " aria-label="Default select example" style="background-color: #c6c6c6;">
+                    <option disabled selected>Open this select menu</option>
+                    <option value="Bandung">Bandung</option>
+                    <option value="Bekasi">Bekasi</option>
+                    <option value="Bogor">Bogor</option>
+                    <option value="Cirebon">Cirebon</option>
+                    <option value="Jakarta">Jakarta</option>
+                    <option value="Karawang">Karawang</option>
+                    <option value="Malang">Malang</option>
+                    <option value="Semarang">Semarang</option>
+                    <option value="Surabaya">Surabaya</option>
+                    <option value="Yogyakarta">Yogyakarta</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+            <div class="form-group row align-items-center fw-semibold">
+              <div class="col-6">Date</div>
+              <div class="col-6">Seat</div>
+            </div>
+            <div class="form-group row align-items-center fw-semibold mb-3">
+              <div class="col-6">
+                <div class="input-group">
+                  <span class="input-group-text" style="background-color: #c6c6c6;"><img src="asset/calender.png" alt="..."></span>
+                  <input type="date" class="form-control" name="dateIndex" id="dateIndex" aria-describedby="helpId"
+                    placeholder="" required style="background-color: #c6c6c6;"/>
+                    <div class="invalid-feedback">
+                      Please fill out this field
+                    </div>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="input-group">
+                  <span class="input-group-text" style="background-color: #c6c6c6;"><img src="asset/seat.png" alt="..."></span>
+                  <input type="number" max="30" min="1" class="form-control" name="seat" id="seatIndex" aria-describedby="helpId"
+                    placeholder="1 (max 30)" required style="background-color: #c6c6c6;"/>
+                    <div class="invalid-feedback">
+                      Please fill out this field
+                    </div>
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col me-auto"></div>
+              <div class="col d-flex justify-content-end">
+                <button type="button" data-bs-toggle="modal" data-bs-target="#staticBackdrop" class="btn fw-semibold" style="background-color: #673f68; color: white;">Price Check</button>
+      
+                <!-- Modal -->
+                <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+                  <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <h1 class="modal-title fs-5" id="staticBackdropLabel">SVTravellz</h1>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                      </div>
+                      <div class="modal-body">
+                        Please Login First
+                      </div>
+                      <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <a href="auth/login.html" class="text-decoration-none">
+                          <button type="button" class="btn btn-primary">Login</button>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Price Check End -->
+
+    <!-- Travel Promotion Start -->
+    <div class="reveal">
+      <div class="row my-5">
+        <div class="col text-center">
+          <h1 class="judul-home2">Travellz Promotion</h1>
+        </div>
+      </div>
+      <div class="row d-flex align-items-center justify-content-center">
+      
+        <!-- Card 1 Start -->
+        <div class="card card-discount col-md-3 col-sm-5 mb-3 mx-3" style="background-color: #d9d9d9;">
+          <div class="card-body ps-0">
+            <h5 class="card-title text-end">Karawang - Jakarta</h5>
+            <div class="row d-flex">
+              <div class="col d-flex">
+                <img src="asset/promo.png" alt="..." style="width: 120px;" class="ps-0 ms-0">
+              </div>
+              <div class="col">
+                <div class="row">
+                  <div class="col justify-content-start text-start ps-0">
+                    <p>Enjoy</p>
+                  </div>
+                  <div class="row">
+                    <div class="col d-flex align-items-center justify-content-center pt-3 fw-semibold" style="height: 10px;">
+                      <p class="disc">50%</p>
+                    </div>
+                    <div class="col ps-3 fw-semibold" style="color: #673f68;">
+                      Discount
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 1 End -->
+      
+        <!-- Card 2 Start -->
+        <div class="card card-discount col-md-3 col-sm-5 mb-3 mx-3" style="background-color: #d9d9d9;">
+          <div class="card-body ps-0">
+            <h5 class="card-title text-end">Jakarta - Bandung</h5>
+            <div class="row d-flex">
+              <div class="col d-flex">
+                <img src="asset/promo.png" alt="..." style="width: 120px;" class="ps-0 ms-0">
+              </div>
+              <div class="col">
+                <div class="row">
+                  <div class="col justify-content-start text-start ps-0">
+                    <p>Enjoy</p>
+                  </div>
+                  <div class="row">
+                    <div class="col d-flex align-items-center justify-content-center pt-3 fw-semibold" style="height: 10px;">
+                      <p class="disc">20%</p>
+                    </div>
+                    <div class="col ps-3 fw-semibold" style="color: #673f68;">
+                      Discount
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 End -->
+      
+        <!-- Card 3 Start -->
+        <div class="card card-discount col-md-3 col-sm-5 mb-3 mx-3" style="background-color: #d9d9d9;">
+          <div class="card-body ps-0">
+            <h5 class="card-title text-end">Karawang - Bogor</h5>
+            <div class="row d-flex">
+              <div class="col d-flex">
+                <img src="asset/promo.png" alt="..." style="width: 120px;" class="ps-0 ms-0">
+              </div>
+              <div class="col">
+                <div class="row">
+                  <div class="col justify-content-start text-start ps-0">
+                    <p>IDR</p>
+                  </div>
+                  <div class="row">
+                    <div class="col d-flex align-items-center justify-content-center pt-3 fw-semibold" style="height: 10px;">
+                      <p class="disc">30.000</p>
+                    </div>
+                    <div class="col ps-0 fw-semibold" style="color: #673f68;">
+                      Book Now!!
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 End -->
+      
+      </div>
+    </div>
+    <!-- Travel Promotion End -->
+
+    <!-- Popular Route Start -->
+    <div class="reveal">
+      <div class="row my-5">
+        <div class="col text-center">
+          <h1 class="judul-home2">Popular Travel Routes</h1>
+        </div>
+      </div>
+      
+      <div class="row d-flex align-items-center justify-content-center mb-4">
+        <!-- Card Yogyakarta Start -->
+        <div class="card card-best col-md-3 col-sm-5 mb-3 mx-3" style="background-color: #d9d9d9;">
+          <div class="row">
+            <div class="col pt-3 d-flex align-items-center">
+              <img src="asset/yogya.png" alt="..." width="260px" style="border-radius: 10px;" id="yogya">
+            </div>
+          </div>
+          <div class="row">
+            <div class="col">
+              <label for="yogya"><b>Yogyakarta </b>to :</label>
+            </div>
+          </div>
+          <div class="row pt-3">
+            <div class="col fw-semibold">
+              Semarang
+            </div>
+            <div class="col">
+              Rp. 79.500
+            </div>
+          </div>
+          <div class="row pt-0 mb-2">
+            <div class="col fw-semibold">
+              Jakarta
+            </div>
+            <div class="col">
+              Rp. 185.000
+            </div>
+          </div>
+        </div>
+        <!-- Card Yogyakarta End -->
+      
+        <!-- Card Bandung Start -->
+        <div class="card card-best col-md-3 col-sm-5 mb-3 mx-3" style="background-color: #d9d9d9;">
+          <div class="row">
+            <div class="col pt-3 d-flex align-items-center">
+              <img src="asset/Bandung_0.jpg" alt="..." width="260px" style="border-radius: 10px;" id="yogya">
+            </div>
+          </div>
+          <div class="row">
+            <div class="col">
+              <label for="yogya"><b>Bandung </b>to :</label>
+            </div>
+          </div>
+          <div class="row pt-3">
+            <div class="col fw-semibold">
+              Jakarta
+            </div>
+            <div class="col">
+              Rp. 109.000
+            </div>
+          </div>
+          <div class="row pt-0 mb-2">
+            <div class="col fw-semibold">
+              Cirebon
+            </div>
+            <div class="col">
+              Rp. 110.000
+            </div>
+          </div>
+        </div>
+        <!-- Card Bandung End -->
+      
+        <!-- Card Jakarta Start -->
+        <div class="card card-best col-md-3 col-sm-5 mb-3 mx-3" style="background-color: #d9d9d9;">
+          <div class="row">
+            <div class="col pt-3 d-flex align-items-center">
+              <img src="asset/jkt.png" alt="..." width="260px" style="border-radius: 10px;" id="yogya">
+            </div>
+          </div>
+          <div class="row">
+            <div class="col">
+              <label for="yogya"><b>Jakarta </b>to :</label>
+            </div>
+          </div>
+          <div class="row pt-3">
+            <div class="col fw-semibold">
+              Bandung
+            </div>
+            <div class="col">
+              Rp. 109.000
+            </div>
+          </div>
+          <div class="row pt-0 mb-2">
+            <div class="col fw-semibold">
+              Bogor
+            </div>
+            <div class="col">
+              Rp. 35.000
+            </div>
+          </div>
+        </div>
+        <!-- Card Jakarta End -->
+      </div>
+    </div>
+    <!-- Popular Route End -->
+
+    <!-- Best Service Start -->
+    <div class="reveal">
+      <div class="row mt-5 mb-4">
+        <div class="col">
+          <h1 class="judul-home2">We Offer Best Services</h1>
+        </div>
+      </div>
+      
+      <div class="row">
+        <div class="col-md-6">
+          <div class="row pb-4">
+            <div class="col-2 pt-1 ps-4">
+              <img src="asset/location.png" alt="..." width="30px">
+            </div>
+            <div class="col d-flex flex-column justify-content-center">
+              <h5>Choose Destination</h5>
+              <p>There are many choices of destinations</p>
+            </div>
+          </div>
+          <div class="row pb-4">
+            <div class="col-2 pt-3" style="max-width: fit-content; width: fit-content;">
+              <img src="asset/sendok-removebg-preview 1.png" alt="..." width="70px">
+            </div>
+            <div class="col d-flex flex-column justify-content-center">
+              <h5>Catering</h5>
+              <p>Each passenger who has purchased a ticket will receive 3 meal packages according to the number of tickets purchased</p>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-2 pt-0" style="max-width: fit-content; width: fit-content;">
+              <img src="asset/bis-removebg-preview 1.png" alt="..." width="70px">
+            </div>
+            <div class="col d-flex flex-column justify-content-center">
+              <h5>Bus dan Travel Ticketing</h5>
+              <p>Many choices of bus and minibus according to their facilities and capacity</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 d-flex align-items-center justify-content-center">
+          <img src="asset/left_bis.png" alt="..." width="500px">
+        </div>
+      </div>
+    </div>
+    <!-- Best Service End -->
+
+    <!-- Testimonal Start -->
+    <div class="reveal">
+      <div class="row mt-5">
+        <div class="col text-center fw-bold" style="color: #673f68;">
+          <h5>Testimonial</h5>
+        </div>
+      </div>
+      <div class="row mb-5 ">
+        <div class="col text-center">
+          <h1 class="judul-home2">What Our Clients Says About Us</h1>
+        </div>
+      </div>
+      
+      <div class="row d-flex align-items-lg-baseline justify-content-center mb-4">
+      
+        <!-- Card 1 Start -->
+        <div class="card col-md-3 col-sm-5 mb-3 mx-3" style="background-color: #d9d9d9;">
+          <div class="card-body">
+            <div class="row">
+              <div class="col-md-2 col-sm-5 mb-3 mx-3 d-flex align-items-center justify-content-center">
+                <img src="asset/client1.png" alt="..." width="50px">
+              </div>
+              <div class="col">
+                <div class="row">
+                  <div class="col">
+                    <h6>Saga Arganata</h6>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col">
+                    <p>Yogyakarta, Jateng</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col">
+                <img src="asset/stars.png" alt="...">
+              </div>
+            </div>
+            <div class="row mt-1">
+              <div class="col">
+                <p>Very helpful and made it easier for me to find travel tickets whenever needed. Thank you SVTravellz</p>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col">
+                <h6>Karawang, Jawa Barat</h6>
+                <p>08-08-2020</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 1 End -->
+      
+        <!-- Card 2 Start -->
+        <div class="card col-md-3 col-sm-5 mb-3 mx-3" style="background-color: #d9d9d9;">
+          <div class="card-body">
+            <div class="row">
+              <div class="col-md-2 col-sm-5 mb-3 mx-3 d-flex align-items-center justify-content-center">
+                <img src="asset/client2.png" alt="..." width="50px">
+              </div>
+              <div class="col">
+                <div class="row">
+                  <div class="col">
+                    <h6>Geya Kamala S</h6>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col">
+                    <p>Jakarta</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col">
+                <img src="asset/stars.png" alt="...">
+              </div>
+            </div>
+            <div class="row mt-1">
+              <div class="col">
+                <p>Very good and easy to use, maybe other bus fleets and other travel agents can be added</p>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col">
+                <h6>Malioboro, Yogyakarta</h6>
+                <p>18-12-2021</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 2 End -->
+      
+        <!-- Card 3 Start -->
+        <div class="card col-md-3 col-sm-5 mb-3 mx-3" style="background-color: #d9d9d9;">
+          <div class="card-body">
+            <div class="row">
+              <div class="col-md-2 col-sm-5 mb-3 mx-3 d-flex align-items-center justify-content-center">
+                <img src="asset/client3.png" alt="..." width="50px">
+              </div>
+              <div class="col">
+                <div class="row">
+                  <div class="col">
+                    <h6>Marvin Abimanyu</h6>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col">
+                    <p>Bandung, Jabar</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col">
+                <img src="asset/stars.png" alt="...">
+              </div>
+            </div>
+            <div class="row mt-1">
+              <div class="col">
+                <p>the easier my trip by ordering tickets no need to queue</p>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col">
+                <h6>Malang, Jawa Timur</h6>
+                <p>16-09-2022</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Card 3 End -->
+      
+      </div>
+    </div>
+    <!-- Testimonal End -->
+
+  </div>
+  <!-- Content End -->
+
+  <!-- Footer Start -->
+  <footer style="background-color: #c6c6c6;">
+    <div class="container">
+      <div class="row py-5">
+        <div class="col-md-3 col-sm-5 mb-2 mt-3 d-flex flex-column justify-content-center align-items-center">
+          <div class="row">
+            <div class="col">
+              <img src="asset/seventeen-kpop-logo-removebg-preview 1.png" alt="..." width="70px">
+            </div>
+          </div>
+          <div class="row">
+            <div class="col">
+              <img src="asset/SVTravellz.png" alt="...">
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3 col-sm-5 mb-2 mt-3">
+          <p class="title-footer fw-bold">Company</p>
+          <p class="point-footer">About Us</p>
+          <p class="point-footer">Destination</p>
+          <p class="point-footer">Packages</p>
+          <p class="point-footer">Contacts</p>
+        </div>
+        <div class="col-md-3 col-sm-5 mb-2 mt-3">
+          <p class="title-footer fw-bold">Help</p>
+          <p class="point-footer">Help / FAQ</p>
+          <p class="point-footer">Cancel Your Travel</p>
+          <p class="point-footer">Press</p>
+        </div>
+        <div class="col-md-3 col-sm-5 mb-2 mt-3">
+          <p class="title-footer fw-bold">More</p>
+          <p class="point-footer">Domestic Travel</p>
+          <p class="point-footer">Investor Relations</p>
+          <p class="point-footer">Partnerships</p>
+          <p class="point-footer">Jobs</p>
+        </div>
+      </div>
+      <hr>
+      <div class="row">
+        <div class="col d-flex justify-content-center align-items-center pb-2 copyright">
+          &copy; SVTRVL 2023, All Right Reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- Footer End -->
+  <script src="js/bootstrap.bundle.js"></script>
+  <script src="index.js"></script>
+</body>
+
+</html>
+
+<!-- https://www.figma.com/file/gIoQjC9npOQGYOKziWwYnT/Booking-Travel-%26-Bus?node-id=0%3A1&t=k73F98eD05JqZetm-1 -->

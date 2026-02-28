@@ -1,0 +1,70 @@
+.judul-home {
+    line-height: 80px;
+    color: black;
+    font-size: 83px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.sub-judul {
+    color: #673F68;
+}
+
+.judul-home2 {
+    color: black;
+    font-size: 55px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    margin: 0; 
+}
+
+.disc {
+    font-size: 30px;
+    color: #673F68;
+}
+
+.card-best {
+    max-width: fit-content;
+    width: fit-content;
+}
+
+.title-footer {
+    font-size: 20px;
+}
+
+.point-footer {
+    line-height: 8px;
+}
+
+.copyright {
+    font-size: 12px;
+}
+
+.animation-1 {
+    position: relative;
+    animation-name: animation-1;
+    animation-duration: 1s;
+    animation-timing-function: ease-out;
+}
+
+@keyframes animation-1 {
+    0%   {top:150px;}
+    100% {top:0px;}
+}
+
+.reveal{
+    position: relative;
+    transform: translateX(-150px);
+    opacity: 0;
+    transition: 2s all ease;
+}
+
+.reveal.active{
+    transform: translateX(0);
+    opacity: 1;
+}

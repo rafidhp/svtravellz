@@ -1,0 +1,27 @@
+.left-animation {
+    position: relative;
+    animation-name: left-animation;
+    animation-duration: 1s;
+    animation-timing-function: ease-out;
+}
+
+@keyframes left-animation {
+    0%   {left:-150px;}
+    /* 20%  {left:0px;}
+    40%  {left:-100px;}
+    60%  {left:0px;}
+    80%  {left:-50px;} */
+    100% {left:0px;}
+}
+
+.right-animation {
+    position: relative;
+    animation-name: right-animation;
+    animation-duration: 1s;
+    animation-timing-function: ease-out;
+}
+
+@keyframes right-animation {
+    0%   {right:-150px;}
+    100% {right:0px;}
+}
